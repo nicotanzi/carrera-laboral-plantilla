@@ -1,0 +1,20 @@
+# CVs viejos y archivos personales de referencia (viven acá pero no se versionan)
+cv/archivo/*
+!cv/archivo/.gitkeep
+
+# Secretos y entornos
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Residuos de LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Temporales
+tmp/
